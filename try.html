@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image with Text</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh; /* full screen height */
+      margin: 0;
+      background: #f4f4f4;
+    }
+    .container {
+      display: flex;
+      align-items: center; /* vertically align image and text */
+      gap: 10px; /* space between image and text (set 0 if no space at all) */
+    }
+    .container img {
+      width: 80px;
+      height: auto;
+      display: block;
+    }
+    .text {
+      line-height: 1; /* makes lines tight */
+    }
+    .text p {
+      margin: 0; /* remove extra margin between lines */
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="your-image.jpg" alt="Sample">
+    <div class="text">
+      <p>First Line of Content</p>
+      <p>Second Line of Content</p>
+    </div>
+  </div>
+</body>
+</html>
